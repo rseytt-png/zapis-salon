@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Салон красоты Гармония — онлайн-запись на стрижку, окрашивание, маникюр." />
+  <title>Гармония — салон красоты | Онлайн-запись</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">Гармония</a>
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#masters">Мастера</a>
+      <a href="#booking" class="nav-cta">Записаться</a>
+    </nav>
+    <button class="menu-btn" aria-label="Меню" id="menuBtn">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-tag">Демо-проект для портфолио</p>
+      <h1>Красота в деталях.<br />Запись за минуту.</h1>
+      <p class="hero-text">Стрижки, окрашивание и уход. Выберите услугу и удобное время — менеджер подтвердит запись в мессенджере.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary">Онлайн-запись</a>
+        <a href="https://t.me/" class="btn btn-outline" target="_blank" rel="noopener">Написать в Telegram</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4.9</strong><span>рейтинг</span></div>
+        <div><strong>8+</strong><span>лет опыта</span></div>
+        <div><strong>15 мин</strong><span>средний ответ</span></div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <h2>Услуги</h2>
+      <p class="section-desc">Популярные процедуры — цены ориентировочные для демо.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Стрижка и укладка</h3>
+          <p class="price">от 2 500 ₽</p>
+          <p>Консультация, мытьё, стрижка, укладка.</p>
+        </article>
+        <article class="card card-featured">
+          <span class="badge">Хит</span>
+          <h3>Окрашивание</h3>
+          <p class="price">от 4 500 ₽</p>
+          <p>Сложное окрашивание, тонирование, уход.</p>
+        </article>
+        <article class="card">
+          <h3>Маникюр</h3>
+          <p class="price">от 1 800 ₽</p>
+          <p>Гель-лак, укрепление, дизайн.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="masters" class="section masters">
+      <h2>Мастера</h2>
+      <div class="masters-grid">
+        <div class="master">
+          <div class="avatar">А</div>
+          <h3>Алина</h3>
+          <p>Стилист, окрашивание</p>
+        </div>
+        <div class="master">
+          <div class="avatar">М</div>
+          <h3>Мария</h3>
+          <p>Маникюр, педикюр</p>
+        </div>
+        <div class="master">
+          <div class="avatar">К</div>
+          <h3>Ксения</h3>
+          <p>Стрижки, укладки</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking">
+      <div class="booking-wrap">
+        <div class="booking-info">
+          <h2>Онлайн-запись</h2>
+          <p>Заполните форму — заявка придёт администратору в Telegram. Мы перезвоним или напишем для подтверждения.</p>
+          <ul>
+            <li>Работаем ежедневно 10:00–21:00</li>
+            <li>Москва, демо-адрес для портфолио</li>
+            <li>Отмена за 3 часа — бесплатно</li>
+          </ul>
+        </div>
+        <form id="bookingForm" class="form" novalidate>
+          <label>
+            Ваше имя
+            <input type="text" name="name" required placeholder="Анна" autocomplete="name" />
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" required placeholder="+7 (999) 123-45-67" autocomplete="tel" />
+          </label>
+          <label>
+            Услуга
+            <select name="service" required>
+              <option value="">Выберите услугу</option>
+              <option>Стрижка и укладка</option>
+              <option>Окрашивание</option>
+              <option>Маникюр</option>
+              <option>Другое</option>
+            </select>
+          </label>
+          <label>
+            Желаемая дата
+            <input type="date" name="date" required />
+          </label>
+          <label>
+            Комментарий <span class="optional">необязательно</span>
+            <textarea name="comment" rows="3" placeholder="Удобное время, пожелания…"></textarea>
+          </label>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Гармония</strong> — демо-проект «ЗаписьСалон» для портфолио</p>
+    <p>Сделано с помощью вайб-кодинга · <a href="#booking">Записаться</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
